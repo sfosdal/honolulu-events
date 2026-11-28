@@ -2617,6 +2617,146 @@
     "checked": "2026-11-26T16:07:05.667Z",
     "from": 46.08
    }
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "Islandwide Crafts & Food Expo - 3 Day Pass",
+   "date": "2026-11-27",
+   "time": "",
+   "url": "https://www.ticketmaster.com/islandwide-crafts-food-expo-3-day-honolulu-hawaii-11-27-2026/event/0A006574ED06D129",
+   "type": "community"
+  },
+  {
+   "venue": "Hawaii Theatre Center",
+   "title": "Josh Johnson’s Comedy Band Camp",
+   "date": "2026-11-27",
+   "time": "",
+   "url": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl000009FaFhMAK",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Active by Teal Black Friday Sale",
+   "date": "2026-11-27",
+   "time": "10:00",
+   "url": "https://saltatkakaako.com/event/active-by-teal-black-friday-sale/",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Village Bottle Shop & Tasting Room: My Heart Bleeds Stout",
+   "date": "2026-11-27",
+   "time": "12:00",
+   "url": "https://saltatkakaako.com/event/village-bottle-shop-tasting-room-my-heart-bleeds-stout/",
+   "type": "community"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Filipiñana",
+   "date": "2026-11-27",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/filipinana-jgvq",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Book of Mormon",
+   "date": "2026-11-27",
+   "time": "14:00",
+   "url": "https://broadwayinhawaii.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "Islandwide Craft and Food Expo",
+   "date": "2026-11-27",
+   "time": "15:00",
+   "url": "https://blaisdellcenter.com/event/islandwide-craft-and-food-expo/2026-11-27/",
+   "type": "community"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Live Sessions @ Hula’s w/ Kalau",
+   "date": "2026-11-27",
+   "time": "18:00",
+   "url": "https://hulas.com/event/live-music-w-kalau/2026-11-27/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Leonid & Friends",
+   "date": "2026-11-27",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/leonid-friends-blue-note-hawaii-tickets/14779553",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:18.657Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Drowned Land",
+   "date": "2026-11-27",
+   "time": "19:00",
+   "url": "https://honolulumuseum.org/events/drowned-land-723n",
+   "type": "arts"
+  },
+  {
+   "venue": "Hawaii Theatre Center",
+   "title": "Josh Johnson",
+   "date": "2026-11-27",
+   "time": "19:00:00",
+   "url": "https://www.hawaiitheatre.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "honolulu dead night",
+   "date": "2026-11-27",
+   "time": "19:30",
+   "url": "https://hbsocialclub.com/event/honolulu-dead-night/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Book of Mormon",
+   "date": "2026-11-27",
+   "time": "20:00",
+   "url": "https://broadwayinhawaii.com",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Arena",
+   "title": "Jo Koy: Koy Meets World",
+   "date": "2026-11-27",
+   "time": "20:00",
+   "url": "https://blaisdellcenter.com/event/jo-koy-koy-meets-world/",
+   "type": "arts"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "the sponges",
+   "date": "2026-11-27",
+   "time": "21:00",
+   "url": "https://hbsocialclub.com/event/the-sponges/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Leonid & Friends",
+   "date": "2026-11-27",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/leonid-friends-blue-note-hawaii-tickets/14779583",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-26T16:07:20.393Z"
+   },
+   "soldOut": true
   }
  ]
 }

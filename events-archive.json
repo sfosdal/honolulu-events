@@ -3008,6 +3008,44 @@
    "time": "19:30",
    "url": "https://broadwayinhawaii.com",
    "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Ladies Night",
+   "date": "2026-12-01",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-ladies-night/2026-12-01/",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Trivia Tuesdays at Village Beer",
+   "date": "2026-12-01",
+   "time": "19:00",
+   "url": "https://saltatkakaako.com/event/trivia-tuesdays-at-village-beer/2026-12-01/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Local Comedy Showcase - Mele KalikiHAHA",
+   "date": "2026-12-01",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/local-comedy-showcase-blue-note-hawaii-tickets/14429914",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-30T00:08:10.038Z",
+    "from": 22.48
+   }
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Book of Mormon",
+   "date": "2026-12-01",
+   "time": "19:30",
+   "url": "https://broadwayinhawaii.com",
+   "type": "arts"
   }
  ]
 }

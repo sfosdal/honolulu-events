@@ -3046,6 +3046,46 @@
    "time": "19:30",
    "url": "https://broadwayinhawaii.com",
    "type": "arts"
+  },
+  {
+   "venue": "Hawaii Theatre Center",
+   "title": "Cheryl Porter Diva: A Concert With The Kamehameha Schools Choir And Live Quartet",
+   "date": "2026-12-02",
+   "time": "",
+   "url": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000Fg1FGMAZ",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Booze & Bros.",
+   "date": "2026-12-02",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-booze-bros/2026-12-02/",
+   "type": "community"
+  },
+  {
+   "venue": "Orvis Auditorium",
+   "title": "Composer’s Symposium",
+   "date": "2026-12-02",
+   "time": "19:30",
+   "url": "https://manoa.hawaii.edu/music/event/composers-symposium-2-2/",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Pitch Dart Club",
+   "date": "2026-12-02",
+   "time": "19:30",
+   "url": "https://saltatkakaako.com/event/pitch-dart-club/2026-12-02/",
+   "type": "community"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Book of Mormon",
+   "date": "2026-12-02",
+   "time": "19:30",
+   "url": "https://broadwayinhawaii.com",
+   "type": "arts"
   }
  ]
 }

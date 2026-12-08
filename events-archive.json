@@ -3518,6 +3518,36 @@
    "time": "19:00",
    "url": "https://www.bishopmuseum.org/calendar/t-rex-extended-cut-screenings-fall-2026/",
    "type": "community"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Open Mic Night",
+   "date": "2026-12-07",
+   "time": "19:00",
+   "url": "https://hulas.com/event/open-mic-night-2/2026-12-07/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Mariah Carey Christmas Tribute by Jiayin",
+   "date": "2026-12-07",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/mariah-carey-christmas-tribute-by-blue-note-hawaii-tickets/14448584",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-07T00:56:32.160Z",
+    "from": 27.86
+   }
+  },
+  {
+   "venue": "Orvis Auditorium",
+   "title": "Piano-Vocal Collaboration Concert",
+   "date": "2026-12-07",
+   "time": "19:30",
+   "url": "https://manoa.hawaii.edu/music/event/piano-vocal-collaboration-concert/",
+   "type": "arts"
   }
  ]
 }

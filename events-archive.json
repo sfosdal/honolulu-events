@@ -3548,6 +3548,52 @@
    "time": "19:30",
    "url": "https://manoa.hawaii.edu/music/event/piano-vocal-collaboration-concert/",
    "type": "arts"
+  },
+  {
+   "venue": "Hawaii Theatre Center",
+   "title": "Kupuna Movie Mornings – “It’s A Wonderful Life” (1946)",
+   "date": "2026-12-08",
+   "time": "",
+   "url": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000Fqq3WMAR",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Ladies Night",
+   "date": "2026-12-08",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-ladies-night/2026-12-08/",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Trivia Tuesdays at Village Beer",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "url": "https://saltatkakaako.com/event/trivia-tuesdays-at-village-beer/2026-12-08/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Kaia Soul: A Very Soulful Christmas",
+   "date": "2026-12-08",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/kaia-soul-a-very-soulful-blue-note-hawaii-tickets/14448844",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-07T00:56:42.478Z",
+    "from": 27.86
+   }
+  },
+  {
+   "venue": "Orvis Auditorium",
+   "title": "UH Chamber Groups",
+   "date": "2026-12-08",
+   "time": "19:30",
+   "url": "https://manoa.hawaii.edu/music/event/uh-chamber-groups/",
+   "type": "arts"
   }
  ]
 }

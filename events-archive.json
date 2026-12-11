@@ -3630,6 +3630,44 @@
     "checked": "2026-12-08T20:46:14.128Z",
     "from": 46.08
    }
+  },
+  {
+   "venue": "Hawaii Theatre Center",
+   "title": "Debbie Gibson’s Winterlicious",
+   "date": "2026-12-10",
+   "time": "",
+   "url": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl000003n2bdMAA",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Highway Inn: Live Music Thursdays",
+   "date": "2026-12-10",
+   "time": "17:30",
+   "url": "https://saltatkakaako.com/event/highway-inn-live-music-thursdays/2026-12-10/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Brother Noland",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/brother-noland-blue-note-hawaii-tickets/15054503",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:08:48.004Z",
+    "from": 46.08
+   }
+  },
+  {
+   "venue": "Orvis Auditorium",
+   "title": "UH Chamber Concert – Lin",
+   "date": "2026-12-10",
+   "time": "19:30",
+   "url": "https://manoa.hawaii.edu/music/event/uh-chamber-concert-lin/",
+   "type": "arts"
   }
  ]
 }

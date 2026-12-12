@@ -3668,6 +3668,106 @@
    "time": "19:30",
    "url": "https://manoa.hawaii.edu/music/event/uh-chamber-concert-lin/",
    "type": "arts"
+  },
+  {
+   "venue": "Waimea Valley",
+   "title": "Prince Lot Kapuāiwa Birthday",
+   "date": "2026-12-11",
+   "time": "09:00",
+   "url": "https://www.waimeavalley.net/events/prince-lot",
+   "type": "community"
+  },
+  {
+   "venue": "ʻIolani Palace",
+   "title": "Royal Hawaiian Band Performance",
+   "date": "2026-12-11",
+   "time": "12:00",
+   "url": "https://www.iolanipalace.org/event/royal-hawaiian-band-performance-233/?event_date=2026-12-11",
+   "type": "community"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "Sip & Shop",
+   "date": "2026-12-11",
+   "time": "17:00",
+   "url": "https://www.bishopmuseum.org/calendar/sip-shop/",
+   "type": "community"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "HŌLEI Music Performance",
+   "date": "2026-12-11",
+   "time": "17:30",
+   "url": "https://www.royalhawaiiancenter.com/events/holei-trio-july",
+   "type": "community"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Steel guitar PERFORMANCE",
+   "date": "2026-12-11",
+   "time": "17:30",
+   "url": "https://www.royalhawaiiancenter.com/events/steel-guitar-performance",
+   "type": "community"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Live Sessions @ Hula’s w/ Kalau",
+   "date": "2026-12-11",
+   "time": "18:00",
+   "url": "https://hulas.com/event/live-music-w-kalau/2026-12-11/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Mo Amer",
+   "date": "2026-12-11",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/mo-amer-blue-note-hawaii-tickets/14301364",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:09:12.183Z",
+    "from": 46.08
+   }
+  },
+  {
+   "venue": "Palikū Theatre",
+   "title": "Makana Mele: Featuring Keauhou and Hālau Mōhala ‘Ilima",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "url": "https://windward.hawaii.edu/events/makana-mele-featuring-keauhou-and-halau-mohala-ilima/",
+   "type": "arts"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "gravedgr",
+   "date": "2026-12-11",
+   "time": "21:00",
+   "url": "https://hbsocialclub.com/event/gravedgr/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Republik",
+   "title": "NGHTMRE - Ages 18+",
+   "date": "2026-12-11",
+   "time": "21:00:00",
+   "url": "http://jointherepublik.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Mo Amer",
+   "date": "2026-12-11",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/mo-amer-blue-note-hawaii-tickets/14301394",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:09:05.744Z",
+    "from": 46.08
+   }
   }
  ]
 }

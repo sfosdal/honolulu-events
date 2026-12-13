@@ -3768,6 +3768,142 @@
     "checked": "2026-12-10T00:09:05.744Z",
     "from": 46.08
    }
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "Mele Kalikimaka Marketplace - SATURDAY",
+   "date": "2026-12-12",
+   "time": "09:00:00",
+   "url": "https://www.ticketmaster.com/mele-kalikimaka-marketplace-saturday-honolulu-hawaii-12-12-2026/event/0A006574ED88D1D7",
+   "type": "community",
+   "tickets": {
+    "box": 9934,
+    "resale": 0,
+    "checked": "2026-12-10T00:29:41.595Z",
+    "from": 6
+   }
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "Kanikapila ma Kaiwiʻula",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "url": "https://www.bishopmuseum.org/calendar/kanikapila-ma-kaiwi%ca%bbula/",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Sunshine People Market x A Pinch of SALT",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "url": "https://saltatkakaako.com/event/sunshine-people-market-x-a-pinch-of-salt/",
+   "type": "community"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Hula’s Catamaran",
+   "date": "2026-12-12",
+   "time": "14:00",
+   "url": "https://hulas.com/event/hulas-catamaran-13/",
+   "type": "concert"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "The Collection in Context: Spirituality & Symbolism",
+   "date": "2026-12-12",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/the-collection-in-context-spirituality-and-symbolism-trgv",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Ballet Hawaii's The Nutcracker",
+   "date": "2026-12-12",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/ballet-hawaiis-the-nutcracker-honolulu-hawaii-12-12-2026/event/0A00653DB0B2EB51",
+   "type": "arts"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Hula Kahiko Performance",
+   "date": "2026-12-12",
+   "time": "17:30",
+   "url": "https://www.royalhawaiiancenter.com/events/hula-kahiko",
+   "type": "community"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Live Sessions @ Hula’s w/ Johnny Stahley",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "url": "https://hulas.com/event/live-music-w-johnny-stahley/2026-12-12/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Mo Amer",
+   "date": "2026-12-12",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/mo-amer-blue-note-hawaii-tickets/14301374",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-12T17:14:40.634Z",
+    "from": 46.08
+   }
+  },
+  {
+   "venue": "Stan Sheriff Center",
+   "title": "Hawaii Rainbow Warriors Mens Basketball vs. Southeastern Louisiana Lions Mens Basketball",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://hawaiiathletics.com/calendar",
+   "type": "sports",
+   "dateTbd": true,
+   "watch": {
+    "tv": [
+     "MW+"
+    ]
+   }
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Locker Room: UNWRAPPED",
+   "date": "2026-12-12",
+   "time": "21:00",
+   "url": "https://hulas.com/event/locker-room/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Republik",
+   "title": "Emo Nite - Ages 18+",
+   "date": "2026-12-12",
+   "time": "21:00:00",
+   "url": "http://jointherepublik.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Mo Amer",
+   "date": "2026-12-12",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/mo-amer-blue-note-hawaii-tickets/14301384",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-12T17:14:52.467Z",
+    "from": 46.08
+   }
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "kill the noise",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "url": "https://hbsocialclub.com/event/kill-the-noise/",
+   "type": "concert"
   }
  ]
 }

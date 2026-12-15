@@ -3964,6 +3964,28 @@
     "checked": "2026-12-12T17:16:09.374Z",
     "from": 34.28
    }
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Open Mic Night",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "url": "https://hulas.com/event/open-mic-night-2/2026-12-14/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Local Comedy Showcase - Mele KalikiHAHA",
+   "date": "2026-12-14",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/local-comedy-showcase-blue-note-hawaii-tickets/14421474",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-14T00:08:56.770Z",
+    "from": 17.09
+   }
   }
  ]
 }

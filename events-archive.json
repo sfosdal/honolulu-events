@@ -4090,6 +4090,66 @@
     "checked": "2026-12-15T06:42:58.162Z",
     "from": 51.46
    }
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Mysterious Skin (4K Remaster)",
+   "date": "2026-12-17",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/mysterious-skin-4k-remaster-q1zy",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Highway Inn: Live Music Thursdays",
+   "date": "2026-12-17",
+   "time": "17:30",
+   "url": "https://saltatkakaako.com/event/highway-inn-live-music-thursdays/2026-12-17/",
+   "type": "community"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "Message in a Bottleneck: An Ancestral Journey Across the Pacific",
+   "date": "2026-12-17",
+   "time": "18:00",
+   "url": "https://www.bishopmuseum.org/calendar/message-in-a-bottleneck-an-ancestral-journey-across-the-pacific/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Jake Shimabukuro's Holidays in Hawaiʻi",
+   "date": "2026-12-17",
+   "time": "18:00:00",
+   "url": "https://www.ticketweb.com/event/jake-shimabukuros-holidays-in-hawaii-blue-note-hawaii-tickets/14001604",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:43:09.809Z",
+    "from": 51.46
+   }
+  },
+  {
+   "venue": "Blaisdell Arena",
+   "title": "John Mulaney: Mister Whatever",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/john-mulaney-mister-whatever-honolulu-hawaii-12-17-2026/event/0A0064BBCFE5B380",
+   "type": "arts"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Jake Shimabukuro's Holidays in Hawaiʻi",
+   "date": "2026-12-17",
+   "time": "20:30:00",
+   "url": "https://www.ticketweb.com/event/jake-shimabukuros-holidays-in-hawaii-blue-note-hawaii-tickets/14001624",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:43:11.737Z",
+    "from": 51.46
+   }
   }
  ]
 }

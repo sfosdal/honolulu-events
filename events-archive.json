@@ -4150,6 +4150,120 @@
     "checked": "2026-12-15T06:43:11.737Z",
     "from": 51.46
    }
+  },
+  {
+   "venue": "ʻIolani Palace",
+   "title": "Royal Hawaiian Band Performance",
+   "date": "2026-12-18",
+   "time": "12:00",
+   "url": "https://www.iolanipalace.org/event/royal-hawaiian-band-performance-234/?event_date=2026-12-18",
+   "type": "community"
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "Hawaii Holiday Craft & Gift Fair - FRIDAY",
+   "date": "2026-12-18",
+   "time": "12:00:00",
+   "url": "https://www.ticketmaster.com/hawaii-holiday-craft-gift-fair-friday-honolulu-hawaii-12-18-2026/event/0A0065827F812B7F",
+   "type": "community",
+   "tickets": {
+    "box": 10000,
+    "resale": 0,
+    "checked": "2026-12-15T06:43:23.749Z",
+    "from": 7
+   }
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Raise the Red Lantern (4K Restoration)",
+   "date": "2026-12-18",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/raise-the-red-lantern-4k-restoration-lzdk",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Free Parking Flea Market",
+   "date": "2026-12-18",
+   "time": "17:00",
+   "url": "https://saltatkakaako.com/event/free-parking-flea-market-8/",
+   "type": "community"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "‘Tis the Season Dance Party with Asian Blend & Funkshun",
+   "date": "2026-12-18",
+   "time": "18:00",
+   "url": "https://hbsocialclub.com/event/asian-blend-w-funkshun/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Live Sessions @ Hula’s w/ Kalau",
+   "date": "2026-12-18",
+   "time": "18:00",
+   "url": "https://hulas.com/event/live-music-w-kalau/2026-12-18/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Jake Shimabukuro's Holidays in Hawaiʻi",
+   "date": "2026-12-18",
+   "time": "18:00:00",
+   "url": "https://www.ticketweb.com/event/jake-shimabukuros-holidays-in-hawaii-blue-note-hawaii-tickets/14001614",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T23:36:10.299Z",
+    "from": 51.46
+   }
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "The Stars Tonight: Trivia Dome",
+   "date": "2026-12-18",
+   "time": "18:15",
+   "url": "https://www.bishopmuseum.org/calendar/the-stars-tonight-trivia-dome-2026/",
+   "type": "community"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "Mysterious Skin (4K Remaster)",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "url": "https://honolulumuseum.org/events/mysterious-skin-4k-remaster-q1zy",
+   "type": "arts"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "The Stars Tonight: Trivia Dome",
+   "date": "2026-12-18",
+   "time": "19:30",
+   "url": "https://www.bishopmuseum.org/calendar/the-stars-tonight-trivia-dome-2026/",
+   "type": "community"
+  },
+  {
+   "venue": "The Republik",
+   "title": "Micro Mania Wrestling",
+   "date": "2026-12-18",
+   "time": "20:00:00",
+   "url": "https://jointherepublik.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Jake Shimabukuro's Holidays in Hawaiʻi",
+   "date": "2026-12-18",
+   "time": "20:30:00",
+   "url": "https://www.ticketweb.com/event/jake-shimabukuros-holidays-in-hawaii-blue-note-hawaii-tickets/14001574",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T23:36:30.096Z",
+    "from": 51.46
+   }
   }
  ]
 }

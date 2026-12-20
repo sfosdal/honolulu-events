@@ -4264,6 +4264,136 @@
     "checked": "2026-12-15T23:36:30.096Z",
     "from": 51.46
    }
+  },
+  {
+   "venue": "Waimea Valley",
+   "title": "Princess Bernice Pauahi Bishop Birthday",
+   "date": "2026-12-19",
+   "time": "09:00",
+   "url": "https://www.waimeavalley.net/events/princess-bernice-bishop",
+   "type": "community"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "E Ō, E Ka Wahine",
+   "date": "2026-12-19",
+   "time": "10:00",
+   "url": "https://www.bishopmuseum.org/calendar/e-o-e-ka-wahine-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "Hawaii Holiday Craft & Gift Fair - SATURDAY",
+   "date": "2026-12-19",
+   "time": "10:00:00",
+   "url": "https://www.ticketmaster.com/hawaii-holiday-craft-gift-fair-saturday-honolulu-hawaii-12-19-2026/event/0A0065827F882B88",
+   "type": "community",
+   "tickets": {
+    "box": 8831,
+    "resale": 0,
+    "checked": "2026-12-19T21:39:39.463Z",
+    "from": 7
+   }
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Hula’s Catamaran",
+   "date": "2026-12-19",
+   "time": "14:00",
+   "url": "https://hulas.com/event/hulas-catamaran-14/",
+   "type": "concert"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "My Sassy Girl (4K Restoration)",
+   "date": "2026-12-19",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/my-sassy-girl-4k-restoration-18pg",
+   "type": "arts"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "The Collection in Context: Spirituality & Symbolism",
+   "date": "2026-12-19",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/the-collection-in-context-spirituality-and-symbolism-trgv",
+   "type": "arts"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Live Sessions @ Hula’s w/ Johnny Stahley",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "url": "https://hulas.com/event/live-music-w-johnny-stahley/2026-12-19/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Chico Bean",
+   "date": "2026-12-19",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/chico-bean-blue-note-hawaii-tickets/14881863",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T20:11:09.041Z",
+    "from": 40.69
+   }
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Elf in Concert",
+   "date": "2026-12-19",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/elf-in-concert-honolulu-hawaii-12-19-2026/event/0A00650EA3B70E7E",
+   "type": "arts"
+  },
+  {
+   "venue": "The Republik",
+   "title": "Micro Mania Wrestling",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://jointherepublik.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blaisdell Arena",
+   "title": "A Perfect Circle plus Special Guest Puscifer",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/a-perfect-circle-plus-special-guest-honolulu-hawaii-12-19-2026/event/0A0064A6ACBFC607",
+   "type": "concert"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "fashion club rave: vol. XIII",
+   "date": "2026-12-19",
+   "time": "21:00",
+   "url": "https://hbsocialclub.com/event/fashion-club-rave-vol-xiii/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Decades: 90s Holiday Edition – All I Want For Christmas Is You",
+   "date": "2026-12-19",
+   "time": "21:00",
+   "url": "https://hulas.com/event/decades-party/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Chico Bean",
+   "date": "2026-12-19",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/chico-bean-blue-note-hawaii-tickets/14881873",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T20:11:21.517Z",
+    "from": 40.69
+   }
   }
  ]
 }

@@ -4394,6 +4394,93 @@
     "checked": "2026-12-19T20:11:21.517Z",
     "from": 40.69
    }
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Winter Mākeke: Holiday Art & Makers Market by Ad 2 Hawaiʻi",
+   "date": "2026-12-20",
+   "time": "10:00",
+   "url": "https://saltatkakaako.com/event/winter-makeke-holiday-art-makers-market-by-ad-2-hawai%ca%bbi/",
+   "type": "community"
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "Hawaii Holiday Craft & Gift Fair - SUNDAY",
+   "date": "2026-12-20",
+   "time": "10:00:00",
+   "url": "https://www.ticketmaster.com/hawaii-holiday-craft-gift-fair-sunday-honolulu-hawaii-12-20-2026/event/0A0065827F8E2B8C",
+   "type": "community",
+   "tickets": {
+    "box": 9982,
+    "resale": 0,
+    "checked": "2026-12-19T21:39:44.860Z",
+    "from": 7
+   }
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Pets & Pilina: Bark in the Park",
+   "date": "2026-12-20",
+   "time": "14:00",
+   "url": "https://saltatkakaako.com/event/pets-pilina-bark-in-the-park/",
+   "type": "community"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Elf in Concert",
+   "date": "2026-12-20",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/elf-in-concert-honolulu-hawaii-12-20-2026/event/0A00650EA3BB0E93",
+   "type": "arts"
+  },
+  {
+   "venue": "Stan Sheriff Center",
+   "title": "Hawaii Rainbow Warriors Mens Basketball vs. UC Irvine Anteaters Mens Basketball",
+   "date": "2026-12-20",
+   "time": "17:00:00",
+   "url": "https://hawaiiathletics.com/calendar",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "MW+"
+    ]
+   }
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Rooftop Stargazing",
+   "date": "2026-12-20",
+   "time": "18:30",
+   "url": "https://www.royalhawaiiancenter.com/events/rooftop-stargazing-2026",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Chico Bean",
+   "date": "2026-12-20",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/chico-bean-blue-note-hawaii-tickets/14881883",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T04:04:03.332Z",
+    "from": 40.69
+   }
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Chico Bean",
+   "date": "2026-12-20",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/chico-bean-blue-note-hawaii-tickets/14881893",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T20:09:13.976Z",
+    "from": 40.69
+   }
   }
  ]
 }
